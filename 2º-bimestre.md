@@ -21,3 +21,25 @@
 ### Importante
 * Para a definição das equipes, devem ser enviadas e apresentadas as propostas de projeto, em que as equipes especificam a aplicação que será desenvolvida.
 * A nota do projeto formará a 1ª nota do 2º bimestre, em conjunto com os exercícios realizados na seguinte proporção: 75% projeto - 25% exercícios.
+
+### Grupos
+> Lucas e Pierry - Fábrica de tecidos  
+> Ester e Jéssica - Fábrica de roupas
+
+> Gabrielly e Maria Fernanda - Loja  
+> Cicero e Jonh Berkeley - Fornecedor
+
+> Filipe Nascimento, Naline Belo e Suênia Santos - Bar  
+> Glicia Iorrana e Sara Oliveira - ?
+
+> Ives e Luciana - Restaurante  
+> Murilo e Alexandre - Delivery
+
+> Kessia e Jaqueline - Catálogo de filmes em cartaz  
+> Maria Eduarda Lira e Vitor - Séries
+
+> Leonardo e Geovani - Loja de games  
+> Gabriel e Mateus - Lan-house
+
+> Renata e Vitória Ismael - Rede social  
+> Davi e Vitória Fernandes - Aplicativo de relacionamento
